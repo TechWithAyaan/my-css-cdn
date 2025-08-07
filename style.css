@@ -1,9 +1,39 @@
-.color14{
+.color-green{
     color: green;
 }
-.back-color14{
+.back-green{
     background-color: green;
 }
-.back-color14:hover{
+.back-green-dark{
     background-color: darkgreen;
+}
+.fs-36{
+    font-size: 36px;
+}
+.color-grey{
+    color: grey;
+}
+.back-grey{
+    background-color: grey;
+}
+.color-red{
+    color: red;
+}
+.back-red{
+   background-color: red;
+}
+.flex{
+    display: flex;
+}
+.jc-c{
+    justify-content: center;
+}
+.ac-c{
+ align-content: center;
+}
+.fd-column{
+    flex-direction: column;
+}
+.fd-row{
+    flex-direction: row;
 }
